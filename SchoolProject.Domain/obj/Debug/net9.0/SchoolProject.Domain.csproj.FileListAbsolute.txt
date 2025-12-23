@@ -1,0 +1,11 @@
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\bin\Debug\net9.0\SchoolProject.Domain.deps.json
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\bin\Debug\net9.0\SchoolProject.Domain.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\bin\Debug\net9.0\SchoolProject.Domain.pdb
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.GeneratedMSBuildEditorConfig.editorconfig
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.AssemblyInfoInputs.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.AssemblyInfo.cs
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.csproj.CoreCompileInputs.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\refint\SchoolProject.Domain.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\SchoolProject.Domain.pdb
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Domain\obj\Debug\net9.0\ref\SchoolProject.Domain.dll

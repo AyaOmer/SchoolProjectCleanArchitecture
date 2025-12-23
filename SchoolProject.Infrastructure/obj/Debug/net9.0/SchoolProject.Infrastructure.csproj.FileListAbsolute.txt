@@ -1,0 +1,17 @@
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Infrastructure.deps.json
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Infrastructure.runtimeconfig.json
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Infrastructure.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Infrastructure.pdb
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Domain.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\bin\Debug\net9.0\SchoolProject.Domain.pdb
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.csproj.AssemblyReference.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.AssemblyInfoInputs.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.AssemblyInfo.cs
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.csproj.CoreCompileInputs.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolPr.D35C9431.Up2Date
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\refint\SchoolProject.Infrastructure.dll
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.pdb
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\SchoolProject.Infrastructure.genruntimeconfig.cache
+G:\USEFULL\.NET\Clean Architecture From Scratch  (Coding Future) شرح بالعربي\EXP\SchoolProject.Infrastructure\obj\Debug\net9.0\ref\SchoolProject.Infrastructure.dll

@@ -1,0 +1,232 @@
+* Lecture 1 *
+Layer Of Clean Architecture 
+1) Domain Layer(Data Layer): Entities In database
+- models 
+-  rules.
+- Enum
+- Localization
+
+2) Infrastructure Layer
+- Migration
+- DbContext
+- Repositries
+- 
+3) Service Layer : buisness logic(in other arcti called application layer )
+- Interface 
+- implementaion Interface 
+
+4) Core Layer (application laer specifc) -> cuz core = application +domain 
+- Handle Request
+- CQRS(MediatR handlers)
+- DTOs
+- AutoMapper
+- business orchestration logic
+
+5) API Layer(Presentaion Layer)
+- Controllers
+- request
+
+
+ثابت
+Controllers في الapi
+الmodels helpers dto etc في الdata
+Repository في الrepo
+Services للservice
+Core شغل الhandlers
+باقي الحاجات دي رأي الشخصي حاجة shared لكن لو على الخمس مشاريع بتاعتنا فأحنا الحمد لله عالجنا الموضوع بشك
+==================================================
+
+* Lecture 2 *
+Reference 
+1- api     -> core
+2- core    -> infra - service - domain 
+3- service -> Data - infra
+4- infra   -> Data
+
+==================================================
+
+* Lecture 3 *
+
+) model called in Clean Architecture  caled ->    Entities
+
+) [InverseProperty("Students")] -> reserve navigation to represent the other half of relation 
+
+) HashSet<DepartmentSubject>(); to prevent repeat 
+
+------
+
+* Package install *
+
+1- Core layer
+
+ No EF Core references here.
+
+ )))))) Needs:((((((
+ Contains use cases, DTOs, service interfaces.
+
+dotnet add package MediatR --version 14.0.0
+dotnet add package AutoMapper.Extensions.Microsoft.DependencyInjection --version 12.0.1
+dotnet add package FluentValidation.DependencyInjectionExtensions --version 12.1.1
+
+dotnet add package Microsoft.Extensions.Localization.Abstractions --version 9.0.11
+
+
+
+
+2- Infrastructure layer
+ Contains AppDbContext, EF Core configuration,  migrations folder.
+
+ )))))) Needs:((((((
+
+dotnet add package  Microsoft.EntityFrameworkCore.SqlServer -v 9.0.11
+dotnet add package Microsoft.EntityFrameworkCore.Tools -v 9.0.11
+
+dotnet add package Microsoft.AspNetCore.Identity.EntityFrameworkCore --version 9.0.11
+
+dotnet add package Microsoft.Extensions.Configuration --version 9.0.11
+dotnet add package Microsoft.Extensions.Configuration.Json --version 9.0.11
+dotnet add package Microsoft.Extensions.Configuration.EnvironmentVariables --version 9.0.11
+
+---
+4- Presentation layer (Web/API)
+ Startup project with Program.cs.
+
+
+)))))) Needs:((((((
+dotnet add package Microsoft.EntityFrameworkCore.Design -v 9.0.11
+dotnet add  package Microsoft.AspNetCore.Authentication.JwtBearer --version 9.0.11
+
+5- Tests layer
+Unit/integration tests.
+
+)))))) Needs:((((((
+
+dotnet add package FluentAssertions --version 8.8.0
+
+==================================================
+
+	* Lecture 4 *
+
+Build Query EndPoints Web Api
+Using Mediator Design Pattern
+Using CQRS Design pattern
+-----------
+- Interface  hold abstract method 
+- Transient good fo Task And Thread
+--------------------------------------------------
+- add as extension method
+builder.Services.AddInfrastructureDependencies().AddServiceDependencies();
+
+public static class ModuleServiceDependencies
+{
+    public static  IServiceCollection AddServiceDependencies(this IServiceCollection service)
+{
+        service.AddTransient<IStudentService,StudentService>();
+        return service;
+}
+
+}
+--------------------------------------------------
+-CQRS
+==================================================
+ 
+ * Lecture 5 *
+ Using AutoMapper in Clean Architecture
+
+AutoMapper
+• services layer depends on IMapper interface only
+ private readonly IMapper _mapper;
+  public async Task<StudentDto> CreateAsync(CreateStudentDto dto)
+    {
+        var student = _mapper.Map<Student>(dto);
+        await _repo.AddAsync(student);
+        return _mapper.Map<StudentDto>(student);
+    }
+•in Core Layer
+public StudentProfile()
+    {
+        CreateMap<Student, StudentDto>();
+        CreateMap<CreateStudentDto, Student>();
+    }
+
+ var studentMapper=_mapper.Map<dest>(source);
+----
+partial class -> part of class  when run all component run as single class
+Each source file contains the definition and declaration of methods that are combined when an application is compiled. We can split classes, structures, interfaces, and other methods using the various source files. 
+
+points to Remember
+All partial classes must contain the partial keyword.
+Partial classes can elaborate on various base classes that will be combined at the compiler time. Any method, interface, and function declared on a partial class is available for all the other parts.
+The source file name for each part of the partial class can be different, but each partial class’s name must be the same.
+The name of all parts of a partial class should be the same.
+All parts of a partial class should be in the same assembly.
+All classes should have public, private, or another accessibility modifier; the accessibility of each part of the partial class should be the same. 
+If we inherit a class or method on a partial class, it will also be inherited for all parts of the partial class.
+If any part of the class is declared with any specific access modifier, then the whole class will be considered of the same type. 
+If any part of the class is declared abstract, then the whole type is abstract, and if any class is declared sealed, the whole class is sealed. 
+
+==================================================
+ * Lecture 6 *
+
+• Response And Response Handler In Clean Architecture
+• increase ton my respones message 
+
+==================================================
+ 
+	* Lecture 7 *
+
+• Use Generic Repositry
+• Add virsual Keyword to a chive phormosmw and one inhireted clas  can  ovveride it 
+==================================================
+
+	* Lecture 8 *
+• AsNoTracking ->Used In get (read Function) thers  no delete edit create operations
+•Quarable  doesnot reguire to turn ling to sql because it Expersion  execute command in sql only things that he need 
+
+• List Or Ienumerable return  the record in database then filter it s
+15:22
+==================================================
+
+	* Lecture 9 *
+replace
+above ever controller
+ [Route("[Area]/[controller]/[action]")]
+
+==================================================
+
+* Lecture 9 *
+    services.Configure<ApiBehaviorOptions>(options =>
+           options.InvalidModelStateResponseFactory = context =>
+           {
+               var errors = context.ModelState
+                    .Where(x => x.Value!.Errors.Count > 0)
+                    .SelectMany(err => err.Value!.Errors
+                             .Select(r => new ValidationFailure(err.Key, r.ErrorMessage)));
+
+               throw new ValidationException(errors);
+           }
+           );
+
+==================================================
+
+* Lecture 15 *15.Pagination in Web Api in Clean Architecture Part 1 شرح بالعربي
+
+• extension method mean use this mean every type has this if int iquarable meant can acces this function 
+
+
+==================================================
+* Lecture 18 *
+for localization in stalkl package 
+Microsoft.Extensions.Localization.Abstractions
+==================
+* Lecture 23 *
+Delation Behavior 
+restrict-> No Action - after delation every value set to null
+CasCade> delete every thing who has relation with this
+
+••
+•••
+•••
+•••
+•••
+
